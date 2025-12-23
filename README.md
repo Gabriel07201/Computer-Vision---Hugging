@@ -1,0 +1,1 @@
+# Repositório voltado para os código e algumas anotações do curso de CV do HuggingFace
